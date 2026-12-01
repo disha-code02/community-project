@@ -1,0 +1,6 @@
+{
+  "name": "National Child Nutrition Monitoring & Awareness Dashboard",
+  "description": "Interactive child nutrition monitoring dashboard and Anganwadi nutrition awareness portal for India (0-6 years), featuring NFHS state analytics, bilingual English/Kannada support, healthy food guide, and age-based diet charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
